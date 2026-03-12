@@ -1,0 +1,48 @@
+# ===========================
+# Java / NetBeans .gitignore
+# ===========================
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Build output
+/build/
+/dist/
+/out/
+
+# NetBeans project files
+/nbproject/private/
+/nbproject/*.properties.bak
+/nbbuild/
+/nbdist/
+
+# Log files
+*.log
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# IDE / Editor
+*.swp
+*.swo
+*~
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Temporary files
+*.tmp
+*.bak
+*.orig

@@ -1,0 +1,4 @@
+Error: Could not find or load main class stickfighter.InterfaceJeu
+Caused by: java.lang.ClassNotFoundException: stickfighter.InterfaceJeu
+Error: Could not find or load main class stickfighter.InterfaceJeu
+Caused by: java.lang.ClassNotFoundException: stickfighter.InterfaceJeu

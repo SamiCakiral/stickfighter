@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<perso>
+    <id>1</id>
+    <nom>ken</nom>
+    <vie>300</vie>
+    <attaque>10</attaque>
+    <defense>10</defense>
+    <vitesse>10</vitesse>
+    <tailleLargeur>100</tailleLargeur>
+    <tailleHauteur>350</tailleHauteur>
+    <combo1>fa,fa</combo1>
+    <combo2>fa,fa,fa</combo2>
+    <combo3>fa,fa,fo</combo3>
+    <combo4>b,av,fo</combo4>
+</perso>
